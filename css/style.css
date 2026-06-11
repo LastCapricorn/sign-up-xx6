@@ -1,0 +1,265 @@
+@font-face {
+    font-family: 'Uncial Antiqua';
+    src: url('../fonts/UncialAntiqua-Regular.woff2') format('woff2'),
+        url('../fonts/UncialAntiqua-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Overlock SC';
+    src: url('../fonts/OverlockSC-Regular.woff2') format('woff2'),
+        url('../fonts/OverlockSC-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+html {
+  box-sizing: border-box;
+  font-size: 16px;
+}
+*, *::before, *::after {
+  box-sizing: inherit;
+  margin: 0;
+  padding: 0;
+}
+body {
+  height: 100dvh;
+  font-family: "Overlock SC";
+  line-height: 1.3;
+  background-color: hsla(40 94% 69% / 0.2);
+}
+.content {
+  width: max(300px, 66dvw);
+  min-height: 100%;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+header {
+  flex: 1;
+  position: relative;
+  min-width: 300px;
+  min-height: 150px;
+  background-image: url("../images/lars_1280_960.jpg");
+  background-size: cover;
+  background-position: 50% 45%;
+  display: flex;
+  align-items: center;
+}
+.overlay {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem;
+  background-color: hsla(0, 0%, 0%, 0.65);
+  padding: 0.4rem 0;
+}
+.overlay .logo {
+  display: block;
+  width: clamp(48px, 6dvw, 96px);
+  border-radius: 50%;
+}
+.overlay .company {
+  font-family: "Uncial Antiqua";
+  font-variant: small-caps;
+  font-size: clamp(40px, 4dvw, 72px);
+  color: hsla(40 94% 69% / 1);
+}
+
+main {
+  flex: 1;
+  min-width: 300px;
+}
+.announcement h2 {
+  text-align: center;
+  font-weight: normal;
+  font-size: clamp(1.5rem, 4dvw, 3.5rem);
+  text-shadow: 0px 0px 3px hsl(40 94% 49% / 1);
+  white-space: nowrap;
+}
+.announcement h2 + span {
+  display: block;
+  font-size: clamp(0.75rem, 2dvw, 1rem);
+  text-align: center;
+  line-height: 0;
+  margin-bottom: 1.5rem;
+}
+.announcement p {
+  font-size: clamp(1rem, 2dvw, 1.5rem);
+  text-align: center;
+  text-wrap-style: pretty;
+}
+
+section + section,
+fieldset + fieldset {
+  margin-top: 1rem;
+}
+fieldset {
+  position: relative;
+  border: 0;
+  border-top: 2px groove hsl(40 94% 79% / 1);
+  border-left: 2px groove hsl(40 94% 79% / 1);
+  box-shadow: 3px 3px 9px 0px hsl(40 94% 39% / 0.2);
+  margin: 0 0.5rem;
+  padding: 0.5rem;
+}
+legend {
+  position: absolute;
+  font-size: 0.85rem;
+  top: -10px;
+  right: 0;
+  background-color: hsl(40 94% 69% / 1);
+  border: 1px solid hsl(40 94% 49% / 1);
+  border-radius: 10px;
+  line-height: 1.1;
+  padding: 0 6px;
+}
+label {
+  display: block;
+  margin-top: 0.5rem;
+}
+input {
+  appearance: none;
+  padding: 0.2rem;
+  font-family: inherit;
+  font-size: inherit;
+  border: none;
+  background: none;
+  box-shadow: 2px 2px 4px 0 hsl(40 94% 69% / 0.6);
+}
+input:focus {
+  outline: 2px solid blue;
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+::placeholder {
+  color: hsl(0 0% 79% / 0.8);
+  font-style: italic;
+}
+.form .drumstick {
+  font-size: 0.65rem;
+}
+.form ul {
+  list-style-type: none;
+}
+.form p,
+.form ul {
+  font-size: 0.75rem;
+  margin-left: 0.5rem;
+}
+.pwd {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+}
+.form li::before {
+  content: "\2717";
+  color: red;
+  margin-right: 0.1rem;
+}
+.form li.okay::before {
+  content: "\2713";
+  color: green;
+  margin-right: 0.1rem;
+}
+.monkey {
+  grid-column: 2 / 3;
+  justify-self: center;
+  cursor: pointer;
+  background-color: hsl(26 70% 89% / 1);
+  border: 2px outset hsl(26 70% 89% / 0.5);
+  border-radius: 4px;
+  font-size: 24px;
+}
+input:user-invalid {
+  outline: 2px solid red;
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+input:user-valid {
+  background-color: hsl(120, 75%, 92%);
+}
+
+.confirmation button {
+  margin-left: 0.5rem;
+  padding: 0.5rem;
+  cursor: pointer;
+  background-color: hsl(26 70% 49% / 1);
+  border: 2px outset hsl(26 70% 49% / 1);
+  border-radius: 6px;
+  font-family: inherit;
+}
+.confirmation p {
+  text-align: center;
+  font-size: clamp(0.85rem, 2dvw, 1.2rem);
+  text-wrap-style: balance;
+  margin-top: 0.5rem;
+}
+.discount {
+  white-space: nowrap;
+  padding: 1px;
+  border-radius: 2px;
+  outline: 1px solid red;
+  outline-style: dashed;
+  color: red;
+}
+.info {
+  width: 30px;
+  aspect-ratio: 1 / 1;
+  position: absolute;
+  bottom: 5px;
+  right: 5px;
+  cursor: pointer;
+  border: 1px solid black;
+  border-radius: 50%;
+  background-color: hsl(40 94% 69% / 0.6);
+  font-family: serif;
+  font-weight: bold;
+  padding-top: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  anchor-name: --info;
+}
+.info-text {
+  position: fixed;
+  position-anchor: --info;
+  position-area: bottom left;
+  width: 0px;
+  font-size: 0;
+  opacity: 0;
+  text-align: center;
+  text-wrap-style: balance;
+  transition: all 400ms ease-in-out;
+}
+.info:hover {
+  background-color: hsl(40 94% 69% / 1);
+}
+.info-text.open {
+  width: 200px;
+  font-size: 0.9rem;
+  padding: 4px;
+  margin: 4px;
+  border: 1px solid black;
+  box-shadow: 4px 4px 8px 0px #0000001f;
+  background-color: hsl(40 94% 69% / 1);
+  opacity: 1;
+}
+.info-text a {
+  white-space: nowrap;
+}
+.info-text.open :last-child {
+  font-size: 0.75rem;
+  opacity: 1;
+  transition: all 400ms ease-in-out;
+}
+@media (width > 933px) {
+  main {
+    margin-top: 2rem;
+  }
+}

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="shortcut icon" href="./images/lc_silver_nofill.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./css/style.css">
+  <script defer src="./js/script.js"></script>
+  <title>Sign-Up Form XX6</title>
+</head>
+<body>
+  <div class="content">
+    <header>
+      <div class="overlay">
+        <a href="https://github.com/LastCapricorn" class="logo" title="LastCapricorn on github"><img src="./images/lc_silver_nofill.svg" class="logo" alt="LC-logo" width="48"></a>
+        <h1 class="company">Trumma</h1>
+      </div>
+      <div class="info">i</div>
+      <div class="info-text">
+        <p>Lars Ulrich from Metallica at the pre-release party of their album “Death Magnetic” at the <a href="https://en.wikipedia.org/wiki/Uber_Arena" title='now called "Uber Arena"'>O2 World Berlin</a> on September 12, 2008</p>
+        <p>(Photo by LastCapricorn)</p>
+      </div>
+    </header>
+    <main>
+      <section class="announcement">
+        <h2>Hit The Kit Like Lars</h2>
+        <span> (...or maybe do not - there are rumours...)</span>
+        <p>What could be more appealing than playing the rhythm of success?</p>
+        <p>Be one of the first participants in our upcoming beginner drum course and secure a <span class="discount">30% discount</span> by signing up now.</p>
+      </section>
+      <section class="form">
+        <form action="#" method="post" id="registration">
+          <p>Fields with <span>&#127831</span> are required.</p>
+          <fieldset>
+            <legend>Tell us who you are</legend>
+            <label for="first_name">First Name<sup class="drumstick">&#127831</sup></label>
+            <input type="text" name="first_name" id="first_name" placeholder="Lars" autocomplete="name" required>
+            <label for="last_name">Last Name<sup class="drumstick">&#127831</sup></label>
+            <input type="text" name="last_name" id="last_name" placeholder="Ulrich" autocomplete="family-name" required>
+          </fieldset>
+          <fieldset>
+            <legend>How to contact you</legend>
+            <label for="email">Email<sup class="drumstick">&#127831</sup></label>
+            <input type="email" name="email" id="email" placeholder="lars.u@metalli.ca" autocomplete="email" required>
+            <label for="phone">Phone Number</label>
+            <input type="tel" name="phone" id="phone" placeholder="+1 555-5555-555" autocomplete="tel">
+          </fieldset>
+          <fieldset class="pwd">
+            <legend>Choose your password</legend>
+            <div>
+              <label for="pwd">Password<sup class="drumstick">&#127831</sup></label>
+              <input type="password" name="pwd" id="pwd" minlength="8" required>
+              <label for="confirm_pwd">Confirm Password<sup class="drumstick">&#127831</sup></label>
+              <input type="password" name="confirm_pwd" id="confirm_pwd" required>
+            </div>
+            <ul>
+              <p>at least:</p>
+              <li name="one">8 chars</li>
+              <li>1 uppercase</li>
+              <li>1 special char</li>
+              <li>1 digit</li>
+            </ul>
+            <button type="button" class="monkey">&#128584;</button>
+          </fieldset>
+        </form>
+      </section>
+      <section class="confirmation">
+        <button type="submit" form="registration">Create Account</button>
+        <p>Are you already taking our recorder lessons? <a href="#">Log in</a> and receive an additional <span class="discount">10% discount</span>.</p>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
+<!-- https://en.wikipedia.org/wiki/Uber_Arena#Notable_events -->
